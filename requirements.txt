@@ -1,0 +1,13 @@
+# PyTorch: install a CUDA-compatible build for your runtime first.
+transformers==4.57.1
+peft==0.17.1
+accelerate==1.11.0
+bitsandbytes==0.48.2
+huggingface-hub==0.36.0
+scikit-learn==1.6.1
+numpy
+pandas
+matplotlib
+seaborn
+joblib
+openpyxl
